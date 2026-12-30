@@ -1,3 +1,6 @@
 node_modules/
 .env*
 playwright-report/
+
+aegis-grid-problem-15224-v1.zip
+aegis-grid-tower-defense/
