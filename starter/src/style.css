@@ -1,0 +1,15 @@
+body {
+  margin: 0;
+  background: #152734;
+  color: #e9e8dc;
+  font-family: system-ui;
+}
+h1 {
+  position: absolute;
+  left: 24px;
+  top: 8px;
+  font-size: 22px;
+}
+canvas {
+  display: block;
+}

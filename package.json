@@ -1,0 +1,30 @@
+{
+  "name": "aegis-grid-15224",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm run typecheck && vite build && node tools/build-core.mjs",
+    "start": "node tools/server.mjs",
+    "test": "node --test tests/core.test.mjs tests/agent.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "test:negative": "node tests/negative.mjs",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test:starter": "node tests/starter-rejection.mjs",
+    "test:balance": "node tools/balance-check.mjs",
+    "format": "prettier --write src tests tools index.html vite.config.ts tsconfig.json"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

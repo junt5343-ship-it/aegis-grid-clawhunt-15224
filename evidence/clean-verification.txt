@@ -1,0 +1,206 @@
+UTC 2026-12-30T13:43:20.500Z
+OS win32 10.0.26300 x64
+Node v26.15.1
+npm 11.21.3
+Fresh temporary project; no node_modules copied; package-lock enforced; npm --offline cache prepopulated.
+
+[reference] $ npm ci --offline
+
+added 31 packages, and audited 32 packages in 3s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+EXIT 0
+
+[reference] $ npm run build
+
+> aegis-grid-15224@2.0.0 build
+> npm run typecheck && vite build && node tools/build-core.mjs
+
+
+> aegis-grid-15224@2.0.0 typecheck
+> tsc --noEmit
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 10 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   4.49 kB │ gzip:   2.09 kB
+dist/assets/index-Ca30IZmO.css    6.07 kB │ gzip:   2.15 kB
+dist/assets/index-B5OjeyHk.js   576.40 kB │ gzip: 145.50 kB
+
+✓ built in 170ms
+CORE + AGENT MODULES COMPILED
+
+EXIT 0
+
+[reference] $ npm test
+
+> aegis-grid-15224@2.0.0 test
+> node --test tests/core.test.mjs tests/agent.test.mjs
+
+✔ R5: Agent API validates commands, cannot grant currency, respects same gameplay rules (3.1842ms)
+✔ R1: five JSON sectors, three distinct waves each, all maps traversable (7.997ms)
+✔ R2: A* agrees with independent BFS on 80 deterministic obstacle layouts (8.3581ms)
+✔ R2/R3: legal builds debit exact prices, four tower classes, unique ownership (0.4016ms)
+✔ R2/R3: bounds, fractional cells, portals, walls and insufficient funds rejected atomically (0.3566ms)
+✔ R2: complete barrier is refused without charging; route changes before it closes (0.5732ms)
+✔ R3: upgrade levels/costs, cap and 65% sale refund (0.1951ms)
+✔ R4: pulse/rail single-target, cannon splash, frost slow have distinct effects (0.4828ms)
+✔ R4: damage upgrades and kill reward affect actual simulation (0.1285ms)
+✔ R5: pause freezes gameplay; resume advances; reset restores defaults (0.6489ms)
+✔ R6: no-defense play loses and cannot start extra waves after loss (2.5699ms)
+✔ R6: win all waves in every sector, correct sequential wave gating (16.3307ms)
+✔ R6: first sector can be won with normal starting economy and four pulse towers (3.7419ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 137.5708
+
+EXIT 0
+
+[reference] $ npm run test:starter
+
+> aegis-grid-15224@2.0.0 test:starter
+> node tests/starter-rejection.mjs
+
+{
+  "candidate": "starter/src/core.ts",
+  "same_test_suite": "tests/core.test.mjs",
+  "expected_outcome": "fail",
+  "actual_exit": 1,
+  "rejected": true
+}
+
+EXIT 0
+
+[reference] $ npm run test:negative
+
+> aegis-grid-15224@2.0.0 test:negative
+> node tests/negative.mjs
+
+[
+  {
+    "mutant": "free-build",
+    "rejected": true,
+    "exit": 1
+  },
+  {
+    "mutant": "no-damage",
+    "rejected": true,
+    "exit": 1
+  },
+  {
+    "mutant": "block-all-paths",
+    "rejected": true,
+    "exit": 1
+  }
+]
+
+EXIT 0
+
+[reference] $ npm run test:balance
+
+> aegis-grid-15224@2.0.0 test:balance
+> node tools/balance-check.mjs
+
+{"level":1,"trial":0,"lives":15,"kills":30,"actions":14}
+{"level":2,"trial":0,"lives":15,"kills":36,"actions":16}
+{"level":3,"trial":0,"lives":15,"kills":34,"actions":19}
+{"level":4,"trial":0,"lives":15,"kills":65,"actions":25}
+{"level":5,"trial":0,"lives":8,"kills":47,"actions":27}
+BALANCE PASS: every sector has a normal-economy winning play trace; no extra currency or damage.
+
+EXIT 0
+
+[reference] $ npm run test:browser
+
+> aegis-grid-15224@2.0.0 test:browser
+> node tests/browser.mjs
+
+AEGIS GRID http://127.0.0.1:61421
+{
+  "passed": true,
+  "browser": "159.0.4402.78",
+  "engine": {
+    "engine": "Three.js",
+    "revision": "188",
+    "calls": 300,
+    "triangles": 7584
+  },
+  "softwareRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "victory": {
+    "lives": 15,
+    "kills": 30,
+    "waves": 3
+  },
+  "checks": [
+    "real WebGL rendering",
+    "actual DOM build/upgrade/sell",
+    "tower type selector",
+    "wave spawn",
+    "pause/resume immutability",
+    "speed toggle",
+    "restart",
+    "desktop/mobile screenshots",
+    "390px no horizontal overflow",
+    "normal-budget first-sector victory through actual buttons",
+    "next-sector navigation",
+    "no page errors",
+    "no external requests"
+  ],
+  "errors": [],
+  "remote": []
+}
+
+EXIT 0
+
+[independent starter] $ npm ci --offline
+
+added 31 packages, and audited 32 packages in 4s
+
+9 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn install-scripts   esbuild@0.28.2 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+
+EXIT 0
+
+[independent starter] $ npm run build
+
+> aegis-grid-15224-starter@2.0.0 build
+> npm run typecheck && vite build && node tools/build-core.mjs
+
+
+> aegis-grid-15224-starter@2.0.0 typecheck
+> tsc --noEmit
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 9 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:   0.33 kB
+dist/assets/index-ixlt8tmc.css    0.14 kB │ gzip:   0.14 kB
+dist/assets/index-p9D15BQy.js   538.83 kB │ gzip: 133.41 kB
+
+✓ built in 210ms
+CORE MODULE COMPILED
+
+EXIT 0

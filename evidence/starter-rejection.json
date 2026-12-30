@@ -1,0 +1,7 @@
+{
+  "candidate": "starter/src/core.ts",
+  "same_test_suite": "tests/core.test.mjs",
+  "expected_outcome": "fail",
+  "actual_exit": 1,
+  "rejected": true
+}

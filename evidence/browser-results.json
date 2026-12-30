@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "browser": "159.0.4402.78",
+  "engine": {
+    "engine": "Three.js",
+    "revision": "188",
+    "calls": 300,
+    "triangles": 7584
+  },
+  "softwareRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "victory": {
+    "lives": 15,
+    "kills": 30,
+    "waves": 3
+  },
+  "checks": [
+    "real WebGL rendering",
+    "actual DOM build/upgrade/sell",
+    "tower type selector",
+    "wave spawn",
+    "pause/resume immutability",
+    "speed toggle",
+    "restart",
+    "desktop/mobile screenshots",
+    "390px no horizontal overflow",
+    "normal-budget first-sector victory through actual buttons",
+    "next-sector navigation",
+    "no page errors",
+    "no external requests"
+  ],
+  "errors": [],
+  "remote": []
+}

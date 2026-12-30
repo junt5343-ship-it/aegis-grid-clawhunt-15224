@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "decision": "全部check必须为true，否则不通过；不以美术分掩盖功能缺失。",
+  "checks": [
+    {
+      "id": "R1",
+      "answer_type": "boolean",
+      "pass_if": "五个JSON关卡，每关三波，入口到核心有效",
+      "evidence": "tests/core.test.mjs: R1；balance-witnesses.json"
+    },
+    {
+      "id": "R2",
+      "answer_type": "boolean",
+      "pass_if": "A*与独立BFS在80种布局长度一致；合法建造成功，越界、占用、封死通路被拒且不扣费",
+      "evidence": "tests/core.test.mjs: R2"
+    },
+    {
+      "id": "R3",
+      "answer_type": "boolean",
+      "pass_if": "四种价格、升级费用、三级上限、65%售卖退款精确",
+      "evidence": "tests/core.test.mjs: R3；真实DOM管理操作"
+    },
+    {
+      "id": "R4",
+      "answer_type": "boolean",
+      "pass_if": "单体/群伤/减速、升级和击杀奖励真实影响模拟",
+      "evidence": "tests/core.test.mjs: R4"
+    },
+    {
+      "id": "R5",
+      "answer_type": "boolean",
+      "pass_if": "暂停冻结、恢复、倍速、重开、启动防重；Agent命令无资源捷径",
+      "evidence": "tests/agent.test.mjs、tests/browser.mjs"
+    },
+    {
+      "id": "R6",
+      "answer_type": "boolean",
+      "pass_if": "无防御失败；五关可赢，正常初始资源存在胜利序列；首关UI获胜并进入第二关",
+      "evidence": "tests/core.test.mjs: R6；balance-check；browser-results.json"
+    },
+    {
+      "id": "R7",
+      "answer_type": "boolean",
+      "pass_if": "真实软件WebGL；鼠标与坐标部署；390px无横向溢出，桌面/手机画面和控件可读，无外部请求或JS报错",
+      "evidence": "tests/browser.mjs、desktop/mobile/combat/victory.png；视觉人工逐项查看"
+    },
+    {
+      "id": "R8",
+      "answer_type": "boolean",
+      "pass_if": "需求、独立起始工程、双锁文件、参考成品、双验收、实跑证据、授权和依赖SPDX都存在",
+      "evidence": "README映射、SOURCES、LICENSE、licenses、平台交付固定commit"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+[
+  {
+    "level": 1,
+    "trial": 0,
+    "seed": 15224,
+    "initialMoney": 230,
+    "lives": 15,
+    "kills": 30,
+    "actions": [
+      {
+        "at": 0,
+        "type": "build",
+        "x": 2,
+        "y": 1,
+        "tower": "cannon"
+      },
+      {
+        "at": 0,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 5,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 1,
+        "y": 3,
+        "tower": "pulse"
+      },
+      {
+        "at": 0,
+        "type": "startWave"
+      },
+      {
+        "at": 6.017,
+        "type": "build",
+        "x": 10,
+        "y": 5,
+        "tower": "pulse"
+      },
+      {
+        "at": 7.467,
+        "type": "startWave"
+      },
+      {
+        "at": 7.483,
+        "type": "build",
+        "x": 1,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 11.483,
+        "type": "build",
+        "x": 9,
+        "y": 6,
+        "tower": "frost"
+      },
+      {
+        "at": 15.567,
+        "type": "startWave"
+      },
+      {
+        "at": 15.583,
+        "type": "build",
+        "x": 4,
+        "y": 3,
+        "tower": "pulse"
+      },
+      {
+        "at": 15.583,
+        "type": "build",
+        "x": 5,
+        "y": 3,
+        "tower": "pulse"
+      },
+      {
+        "at": 19.583,
+        "type": "upgrade",
+        "id": 26
+      },
+      {
+        "at": 23.583,
+        "type": "build",
+        "x": 5,
+        "y": 2,
+        "tower": "pulse"
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "trial": 0,
+    "seed": 16224,
+    "initialMoney": 260,
+    "lives": 15,
+    "kills": 36,
+    "actions": [
+      {
+        "at": 0,
+        "type": "build",
+        "x": 6,
+        "y": 6,
+        "tower": "rail"
+      },
+      {
+        "at": 0,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 1,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 0,
+        "type": "startWave"
+      },
+      {
+        "at": 6.017,
+        "type": "build",
+        "x": 7,
+        "y": 3,
+        "tower": "pulse"
+      },
+      {
+        "at": 6.017,
+        "type": "upgrade",
+        "id": 11
+      },
+      {
+        "at": 8.017,
+        "type": "upgrade",
+        "id": 2
+      },
+      {
+        "at": 8.25,
+        "type": "startWave"
+      },
+      {
+        "at": 8.267,
+        "type": "upgrade",
+        "id": 2
+      },
+      {
+        "at": 12.267,
+        "type": "build",
+        "x": 9,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 18.083,
+        "type": "startWave"
+      },
+      {
+        "at": 18.1,
+        "type": "build",
+        "x": 4,
+        "y": 3,
+        "tower": "pulse"
+      },
+      {
+        "at": 18.1,
+        "type": "upgrade",
+        "id": 28
+      },
+      {
+        "at": 18.1,
+        "type": "build",
+        "x": 4,
+        "y": 5,
+        "tower": "frost"
+      },
+      {
+        "at": 22.1,
+        "type": "build",
+        "x": 4,
+        "y": 4,
+        "tower": "pulse"
+      },
+      {
+        "at": 24.1,
+        "type": "upgrade",
+        "id": 20
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "trial": 0,
+    "seed": 17224,
+    "initialMoney": 290,
+    "lives": 15,
+    "kills": 34,
+    "actions": [
+      {
+        "at": 0,
+        "type": "build",
+        "x": 10,
+        "y": 4,
+        "tower": "pulse"
+      },
+      {
+        "at": 0,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 0,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 7,
+        "y": 1,
+        "tower": "frost"
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 1,
+        "y": 6,
+        "tower": "frost"
+      },
+      {
+        "at": 0,
+        "type": "startWave"
+      },
+      {
+        "at": 14.017,
+        "type": "upgrade",
+        "id": 2
+      },
+      {
+        "at": 18.017,
+        "type": "upgrade",
+        "id": 3
+      },
+      {
+        "at": 18.867,
+        "type": "startWave"
+      },
+      {
+        "at": 18.883,
+        "type": "build",
+        "x": 2,
+        "y": 2,
+        "tower": "pulse"
+      },
+      {
+        "at": 20.883,
+        "type": "build",
+        "x": 8,
+        "y": 2,
+        "tower": "pulse"
+      },
+      {
+        "at": 28.883,
+        "type": "upgrade",
+        "id": 13
+      },
+      {
+        "at": 34.883,
+        "type": "build",
+        "x": 6,
+        "y": 6,
+        "tower": "pulse"
+      },
+      {
+        "at": 36.5,
+        "type": "startWave"
+      },
+      {
+        "at": 36.517,
+        "type": "build",
+        "x": 7,
+        "y": 5,
+        "tower": "cannon"
+      },
+      {
+        "at": 36.517,
+        "type": "upgrade",
+        "id": 26
+      },
+      {
+        "at": 42.517,
+        "type": "build",
+        "x": 9,
+        "y": 6,
+        "tower": "pulse"
+      },
+      {
+        "at": 48.517,
+        "type": "upgrade",
+        "id": 35
+      },
+      {
+        "at": 50.517,
+        "type": "build",
+        "x": 1,
+        "y": 3,
+        "tower": "pulse"
+      }
+    ]
+  },
+  {
+    "level": 4,
+    "trial": 0,
+    "seed": 18224,
+    "initialMoney": 320,
+    "lives": 15,
+    "kills": 65,
+    "actions": [
+      {
+        "at": 0,
+        "type": "build",
+        "x": 3,
+        "y": 2,
+        "tower": "cannon"
+      },
+      {
+        "at": 0,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 6,
+        "y": 4,
+        "tower": "pulse"
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 1,
+        "y": 4,
+        "tower": "frost"
+      },
+      {
+        "at": 0,
+        "type": "upgrade",
+        "id": 3
+      },
+      {
+        "at": 0,
+        "type": "startWave"
+      },
+      {
+        "at": 4.017,
+        "type": "build",
+        "x": 4,
+        "y": 6,
+        "tower": "pulse"
+      },
+      {
+        "at": 4.017,
+        "type": "build",
+        "x": 7,
+        "y": 3,
+        "tower": "pulse"
+      },
+      {
+        "at": 8.017,
+        "type": "upgrade",
+        "id": 3
+      },
+      {
+        "at": 9.883,
+        "type": "startWave"
+      },
+      {
+        "at": 9.9,
+        "type": "upgrade",
+        "id": 15
+      },
+      {
+        "at": 9.9,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 11.9,
+        "type": "upgrade",
+        "id": 2
+      },
+      {
+        "at": 13.9,
+        "type": "build",
+        "x": 7,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 15.9,
+        "type": "build",
+        "x": 8,
+        "y": 1,
+        "tower": "cannon"
+      },
+      {
+        "at": 15.9,
+        "type": "upgrade",
+        "id": 36
+      },
+      {
+        "at": 17.9,
+        "type": "upgrade",
+        "id": 36
+      },
+      {
+        "at": 19.017,
+        "type": "startWave"
+      },
+      {
+        "at": 19.033,
+        "type": "build",
+        "x": 9,
+        "y": 6,
+        "tower": "cannon"
+      },
+      {
+        "at": 21.033,
+        "type": "upgrade",
+        "id": 43
+      },
+      {
+        "at": 21.033,
+        "type": "build",
+        "x": 7,
+        "y": 6,
+        "tower": "pulse"
+      },
+      {
+        "at": 23.033,
+        "type": "build",
+        "x": 5,
+        "y": 1,
+        "tower": "cannon"
+      },
+      {
+        "at": 25.033,
+        "type": "build",
+        "x": 4,
+        "y": 1,
+        "tower": "cannon"
+      },
+      {
+        "at": 27.033,
+        "type": "build",
+        "x": 1,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 27.033,
+        "type": "build",
+        "x": 5,
+        "y": 4,
+        "tower": "pulse"
+      }
+    ]
+  },
+  {
+    "level": 5,
+    "trial": 0,
+    "seed": 19224,
+    "initialMoney": 350,
+    "lives": 8,
+    "kills": 47,
+    "actions": [
+      {
+        "at": 0,
+        "type": "build",
+        "x": 7,
+        "y": 6,
+        "tower": "frost"
+      },
+      {
+        "at": 0,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 6,
+        "y": 5,
+        "tower": "pulse"
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 3,
+        "y": 4,
+        "tower": "frost"
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 4,
+        "y": 5,
+        "tower": "cannon"
+      },
+      {
+        "at": 0,
+        "type": "build",
+        "x": 5,
+        "y": 6,
+        "tower": "pulse"
+      },
+      {
+        "at": 0,
+        "type": "startWave"
+      },
+      {
+        "at": 8.017,
+        "type": "build",
+        "x": 3,
+        "y": 6,
+        "tower": "pulse"
+      },
+      {
+        "at": 10.017,
+        "type": "upgrade",
+        "id": 2
+      },
+      {
+        "at": 16.017,
+        "type": "upgrade",
+        "id": 5
+      },
+      {
+        "at": 19.133,
+        "type": "startWave"
+      },
+      {
+        "at": 19.15,
+        "type": "upgrade",
+        "id": 3
+      },
+      {
+        "at": 19.15,
+        "type": "build",
+        "x": 7,
+        "y": 4,
+        "tower": "pulse"
+      },
+      {
+        "at": 25.15,
+        "type": "upgrade",
+        "id": 2
+      },
+      {
+        "at": 29.15,
+        "type": "upgrade",
+        "id": 17
+      },
+      {
+        "at": 31.15,
+        "type": "upgrade",
+        "id": 4
+      },
+      {
+        "at": 35.15,
+        "type": "upgrade",
+        "id": 1
+      },
+      {
+        "at": 35.167,
+        "type": "startWave"
+      },
+      {
+        "at": 35.183,
+        "type": "build",
+        "x": 8,
+        "y": 2,
+        "tower": "frost"
+      },
+      {
+        "at": 35.183,
+        "type": "build",
+        "x": 7,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 39.183,
+        "type": "build",
+        "x": 7,
+        "y": 5,
+        "tower": "pulse"
+      },
+      {
+        "at": 41.183,
+        "type": "build",
+        "x": 2,
+        "y": 4,
+        "tower": "frost"
+      },
+      {
+        "at": 45.183,
+        "type": "build",
+        "x": 2,
+        "y": 1,
+        "tower": "pulse"
+      },
+      {
+        "at": 47.183,
+        "type": "upgrade",
+        "id": 60
+      },
+      {
+        "at": 47.183,
+        "type": "upgrade",
+        "id": 22
+      },
+      {
+        "at": 49.183,
+        "type": "upgrade",
+        "id": 60
+      },
+      {
+        "at": 51.183,
+        "type": "build",
+        "x": 10,
+        "y": 1,
+        "tower": "pulse"
+      }
+    ]
+  }
+]

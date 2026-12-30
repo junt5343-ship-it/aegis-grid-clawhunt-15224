@@ -1,0 +1,17 @@
+[
+  {
+    "mutant": "free-build",
+    "rejected": true,
+    "exit": 1
+  },
+  {
+    "mutant": "no-damage",
+    "rejected": true,
+    "exit": 1
+  },
+  {
+    "mutant": "block-all-paths",
+    "rejected": true,
+    "exit": 1
+  }
+]

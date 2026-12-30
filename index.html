@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>AEGIS GRID · 立体哨塔</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./">A<span>◈</span>GIS <b>GRID</b></a
+      ><span class="edition">TACTICAL DEFENSE / 06212</span
+      ><span class="online">● LOCAL SIMULATION</span>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">THE LAST LINE OF LIGHT</p>
+          <h1>每一座塔，<br />都是一条新防线<span>。</span></h1>
+          <p class="sub">建造 · 改道 · 守住核心</p>
+        </div>
+        <div class="sector">
+          <span>当前战区</span>
+          <h2 id="sector"></h2>
+          <p id="subtitle"></p>
+        </div>
+      </section>
+      <ol class="sector-tabs" aria-label="五大战区">
+        <li data-sector>01 EMBER</li>
+        <li data-sector>02 GLASS</li>
+        <li data-sector>03 IRON</li>
+        <li data-sector>04 NEON</li>
+        <li data-sector>05 LIGHT</li>
+      </ol>
+      <section class="dashboard">
+        <div class="battle">
+          <div class="metrics">
+            <div>能量 <strong id="money"></strong></div>
+            <div>核心 <strong id="lives"></strong></div>
+            <div>波次 <strong id="wave"></strong></div>
+            <div>击破 <strong id="kills"></strong></div>
+          </div>
+          <div id="viewport" aria-label="三维塔防战场，可用右侧坐标控件部署">
+            <canvas id="scene"></canvas>
+            <div class="map-tag">ISOMETRIC VIEW <span>12 × 8</span></div>
+            <div id="outcome" class="outcome" hidden>
+              <span class="eyebrow">SECTOR REPORT</span>
+              <h3 id="outcome-title"></h3>
+              <p id="outcome-detail"></p>
+            </div>
+            <div class="legend">
+              <i></i> 路线预览 <i class="coral"></i> 入侵端
+              <i class="mint"></i> 能量核心
+            </div>
+          </div>
+          <div class="toolbar">
+            <button id="start" class="primary">启动下一波 →</button
+            ><button id="pause">暂停</button><button id="speed">速度 ×1</button
+            ><button id="reset">重开本关</button
+            ><button id="next" hidden>下一战区 →</button>
+          </div>
+          <p id="message" role="status" aria-live="polite"></p>
+        </div>
+        <aside>
+          <p class="eyebrow">BUILD YOUR DEFENSE</p>
+          <h2>部署防御塔</h2>
+          <div id="types"></div>
+          <div class="coordinate">
+            <p>点击战场空格建造，点击已有塔进行管理。也可输入坐标：</p>
+            <label
+              >X
+              <input id="x" type="number" min="0" max="11" value="3" /></label
+            ><label
+              >Y <input id="y" type="number" min="0" max="7" value="3" /></label
+            ><button id="deploy">部署</button>
+          </div>
+          <section class="manage">
+            <h3 id="selected">尚未选中防御塔</h3>
+            <p id="details">建造最高三级炮塔，用不同射程和伤害方式构成防线。</p>
+            <button id="upgrade" disabled>升级</button
+            ><button id="sell" disabled>出售 · 回收65%</button>
+          </section>
+          <details>
+            <summary>作战指引</summary>
+            <p>
+              敌人通过核心损失1点耐久；耐久归零失败。每关三波全部结束且核心仍有耐久即获胜，点击“下一战区”挑战五关。击破获得能量，波次完成另有奖励。每关重新分配初始资源。
+            </p>
+            <p>
+              脉冲持续输出；榴弹对聚集敌人造成范围伤害；寒霜降低移动速度；轨道炮远距离打击高生命目标。建造可改变路线，但封死全部通路的操作会被拒绝且不扣费。
+            </p>
+            <p>快捷键：空格启动、P暂停、R重开。此作品无音频。</p>
+          </details>
+        </aside>
+      </section>
+      <footer>
+        <span>AEGIS GRID / 立体哨塔</span
+        ><span>原创程序化场景 · Three.js · 无外部素材请求</span>
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

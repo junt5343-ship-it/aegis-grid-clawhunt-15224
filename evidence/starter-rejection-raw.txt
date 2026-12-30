@@ -1,0 +1,245 @@
+$ node --test tests/core.test.mjs
+Candidate: compiled starter/src/core.ts
+✖ R1: five JSON sectors, three distinct waves each, all maps traversable (3.6486ms)
+✖ R2: A* agrees with independent BFS on 80 deterministic obstacle layouts (0.9387ms)
+✖ R2/R3: legal builds debit exact prices, four tower classes, unique ownership (0.2389ms)
+✔ R2/R3: bounds, fractional cells, portals, walls and insufficient funds rejected atomically (0.1344ms)
+✖ R2: complete barrier is refused without charging; route changes before it closes (0.4676ms)
+✖ R3: upgrade levels/costs, cap and 65% sale refund (0.1417ms)
+✖ R4: pulse/rail single-target, cannon splash, frost slow have distinct effects (0.1921ms)
+✖ R4: damage upgrades and kill reward affect actual simulation (0.1038ms)
+✖ R5: pause freezes gameplay; resume advances; reset restores defaults (0.5331ms)
+✖ R6: no-defense play loses and cannot start extra waves after loss (0.5989ms)
+✖ R6: win all waves in every sector, correct sequential wave gating (0.1888ms)
+✖ R6: first sector can be won with normal starting economy and four pulse towers (0.16ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 1
+ℹ fail 11
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 76.0716
+
+✖ failing tests:
+
+test at tests\core.test.mjs:44:1
+✖ R1: five JSON sectors, three distinct waves each, all maps traversable (3.6486ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.path())
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:50:12)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.start (node:internal/test_runner/test:1306:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:363:17) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: null,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:55:1
+✖ R2: A* agrees with independent BFS on 80 deterministic obstacle layouts (0.9387ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  undefined !== 14
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:70:12)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:363:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: 14,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:82:1
+✖ R2/R3: legal builds debit exact prices, four tower classes, unique ownership (0.2389ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(r.ok)
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:88:12)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:109:1
+✖ R2: complete barrier is refused without charging; route changes before it closes (0.4676ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.build(2, y, "pulse").ok)
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:113:42)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:120:1
+✖ R3: upgrade levels/costs, cap and 65% sale refund (0.1417ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.upgrade(r.id))
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:124:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:186:1
+✖ R4: pulse/rail single-target, cannon splash, frost slow have distinct effects (0.1921ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  200 !== 192
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:191:12)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 200,
+    expected: 192,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:199:1
+✖ R4: damage upgrades and kill reward affect actual simulation (0.1038ms)
+  TypeError [Error]: Cannot read properties of undefined (reading 'id')
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:201:25)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7)
+
+test at tests\core.test.mjs:209:1
+✖ R5: pause freezes gameplay; resume advances; reset restores defaults (0.5331ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.time > s.time)
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:219:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:226:1
+✖ R6: no-defense play loses and cannot start extra waves after loss (0.5989ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  'build' !== 'lost'
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:233:10)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'build',
+    expected: 'lost',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:237:1
+✖ R6: win all waves in every sector, correct sequential wave gating (0.1888ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.startWave())
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:249:14)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\core.test.mjs:259:1
+✖ R6: first sector can be won with normal starting economy and four pulse towers (0.16ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(g.build(...p, "pulse").ok)
+  
+      at TestContext.<anonymous> (file:///F:/DevCache/clawhunt-verification/15224-v2-AGH3Bt/scratch/aegis-starter-check-HfJW46/tests/core.test.mjs:267:12)
+      at Test.runInAsyncScope (node:internal/test_runner/test:896:14)
+      at Test.run (node:internal/test_runner/test:1446:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1018:18)
+      at Test.postRun (node:internal/test_runner/test:1588:19)
+      at Test.run (node:internal/test_runner/test:1511:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1018:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+EXIT 1

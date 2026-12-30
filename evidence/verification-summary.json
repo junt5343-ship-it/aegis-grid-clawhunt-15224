@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "node": "v26.15.1",
+  "npm": "11.21.3",
+  "reference_core_and_agent_tests": 13,
+  "empty_starter_rejected": true,
+  "independent_starter_build": true,
+  "negative_controls": 3,
+  "sectors_normal_budget_won": 5,
+  "software_webgl": true,
+  "offline_cached_install": true,
+  "at": "2026-12-30T13:43:58.786Z"
+}
